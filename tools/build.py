@@ -172,6 +172,8 @@ GLOBE = ("M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-2.95a15.7 15.7 0 0 0-1
          "H5.1a7.99 7.99 0 0 1 4.33-3.56A15.7 15.7 0 0 0 8.05 8ZM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 "
          "0 1 12 19.96ZM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4Zm.25 5.56c.6-1.11 1.06-2.31 1.38"
          "-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56ZM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38Z")
+BOOK = "M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2ZM6 4h5v8l-2.5-1.5L6 12V4Z"
+CODE = "M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4Zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4Z"
 PEN = "M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25ZM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"
 
 
@@ -378,12 +380,39 @@ def work_card(t, title, kind, img):
     return s
 
 
+def oss_lines(desc):
+    return wrap(desc, "geist", 400, 16, 412 - 52)
+
+
+def oss_card(t, name, desc, chips, version, accent, lines):
+    """Open-source package card. `lines` is the tallest description among the cards, so they line up."""
+    W = 412
+    H = 242 + lines * 23
+    s = Svg(W, H)
+    card_frame(s, t, W, H, 22)
+    s.add(f'<rect x="26" y="26" width="52" height="52" rx="14" fill="{t["tile"]}" stroke="{t["line"]}"/>')
+    s.add(raw_icon(CODE, 40, 40, 24, ORANGE))
+    s.text(W - 26, 57, version, "M5", 13, t["muted"], anchor="end", spacing=1)
+    s.add(f'<rect x="26" y="98" width="6" height="26" rx="3" fill="{accent}"/>')
+    s.text(42, 119, name, "G6", 22, t["text"])
+    for j, ln in enumerate(oss_lines(desc)):
+        s.text(26, 152 + j * 23, ln, "G4", 16, t["muted"])
+    y = 152 + lines * 23 - 4
+    chip_row(s, t, 26, y, chips)
+    s.add(f'<rect x="26" y="{y + 44}" width="{W - 52}" height="1" fill="{t["line"]}"/>')
+    s.text(26, y + 72, "READ THE DOCS", "M5", 13, ORANGE, spacing=1)
+    s.add(f'<path d="M{W - 42} {y + 58} l9 0 m0 0 l0 9 m0 -9 l-11 11" stroke="{ORANGE}" stroke-width="2" fill="none" stroke-linecap="round"/>')
+    return s
+
+
 def pill(t, label, ic):
     w = int(text_width(label, "geist", 600, 16) + 66)
     s = Svg(w, 46)
     s.add(f'<rect x="0.5" y="0.5" width="{w - 1}" height="45" rx="23" fill="{t["card"]}" stroke="{t["line"]}"/>')
     if ic == "globe":
         s.add(raw_icon(GLOBE, 18, 13, 20, ORANGE))
+    elif ic in ("book", "code"):
+        s.add(raw_icon(BOOK if ic == "book" else CODE, 18, 13, 20, ORANGE))
     elif ic == "contra":
         s.add(f'<circle cx="28" cy="23" r="10" fill="{ORANGE}"/>')
         s.text(28, 28, "C", "G8", 13, "#ffffff", anchor="middle")
@@ -493,6 +522,21 @@ WORK = [
     ("blackmomento", "The Black Momento", "E-COMMERCE"), ("blckbuster", "Blckbuster", "WEB3 MARKETPLACE"),
 ]
 
+# Descriptions are the repositories' own GitHub descriptions, word for word.
+OSS = [
+    ("safe-redirect-check",
+     "An SSRF-safe fetch that refuses private addresses at every redirect hop, and a redirect-chain auditor that labels each hop.",
+     ["TypeScript", "Apache-2.0"], "v0.1.0", ORANGE),
+    ("parse-price",
+     "Turn \"1.234,56 \u20ac\", \"CHF 1'234.50\" or \"\u20b91,23,456\" into a number and a currency code, working out the decimal separator from context.",
+     ["TypeScript", "MIT"], "v0.1.0", PINK),
+    ("next-indexing-kit",
+     "One switch for whether a Next.js App Router site may be indexed: sharded sitemaps with real lastmod, llms.txt, robots.txt with AI-crawler rules, and a test that fails if any page is indexable before launch.",
+     ["TypeScript", "MIT"], "v0.1.0", VIOLET),
+]
+
+OSS_LINKS = [("docs", "Documentation", "book"), ("repos", "All repositories", "code")]
+
 PILLS = [("site", "Website", "globe"), ("framer", "Framer", "framer"), ("contra", "Contra", "contra"),
          ("fiverr", "Fiverr", "fiverr"), ("x", "X", "x"), ("youtube", "YouTube", "youtube"),
          ("instagram", "Instagram", "instagram"), ("linkedin", "LinkedIn", "linkedin")]
@@ -505,13 +549,19 @@ def main():
     for name, t in THEMES.items():
         sizes[f"{name}/now"] = save(now_strip(t), name, "now.svg")
         for key, label, title, note in [("01", "PRODUCTS", "Products I've built", "Designed, built and shipped in-house"),
-                                        ("02", "SERVICES", "What I can do for you", "Every card opens the matching gig"),
-                                        ("03", "SELECTED WORK", "Selected client work", "Full case studies on Behance"),
-                                        ("04", "STACK", "Tools I ship with", "Design, code, AI and Web3"),
-                                        ("05", "ACTIVITY", "Building in public", "Updated daily by GitHub Actions")]:
+                                        ("02", "OPEN SOURCE", "Open source", "Libraries and tools, MIT or Apache-2.0"),
+                                        ("03", "SERVICES", "What I can do for you", "Every card opens the matching gig"),
+                                        ("04", "SELECTED WORK", "Selected client work", "Full case studies on Behance"),
+                                        ("05", "STACK", "Tools I ship with", "Design, code, AI and Web3"),
+                                        ("06", "ACTIVITY", "Building in public", "Updated daily by GitHub Actions")]:
             sizes[f"{name}/s{key}"] = save(section(t, key, label, title, note), name, f"s{key}.svg")
         for slug, nm, img, tag, chips, url, acc in PRODUCTS:
             sizes[f"{name}/p-{slug}"] = save(product_card(t, nm, img, tag, chips, url, acc), name, f"p-{slug}.svg")
+        tallest = max(len(oss_lines(desc)) for _, desc, *_ in OSS)
+        for slug, desc, chips, version, acc in OSS:
+            sizes[f"{name}/o-{slug}"] = save(oss_card(t, slug, desc, chips, version, acc, tallest), name, f"o-{slug}.svg")
+        for slug, label, ic in OSS_LINKS:
+            sizes[f"{name}/l-{slug}"] = save(pill(t, label, ic), name, f"l-{slug}.svg")
         for slug, title, desc, icons in SERVICES:
             sizes[f"{name}/sv-{slug}"] = save(service_card(t, title, desc, icons, "VIEW ON FIVERR"), name, f"sv-{slug}.svg")
         for slug, title, kind in WORK:
