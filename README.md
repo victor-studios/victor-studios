@@ -23,7 +23,21 @@
 </p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"><img src="assets/light/s02.svg" width="100%" alt="What I can do for you"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"><img src="assets/light/s02.svg" width="100%" alt="Open source"></picture>
+
+<p align="center">
+<a href="https://victor-studios.github.io/open-source/packages/safe-redirect-check"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/o-safe-redirect-check.svg"><img src="assets/light/o-safe-redirect-check.svg" width="32%" alt="safe-redirect-check: An SSRF-safe fetch that refuses private addresses at every redirect hop, and a redirect-chain auditor that labels each hop."></picture></a>
+<a href="https://victor-studios.github.io/open-source/packages/parse-price"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/o-parse-price.svg"><img src="assets/light/o-parse-price.svg" width="32%" alt="parse-price: Turn &quot;1.234,56 €&quot;, &quot;CHF 1'234.50&quot; or &quot;₹1,23,456&quot; into a number and a currency code, working out the decimal separator from context."></picture></a>
+<a href="https://victor-studios.github.io/open-source/packages/next-indexing-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/o-next-indexing-kit.svg"><img src="assets/light/o-next-indexing-kit.svg" width="32%" alt="next-indexing-kit: One switch for whether a Next.js App Router site may be indexed: sharded sitemaps with real lastmod, llms.txt, robots.txt with AI-crawler rules, and a test that fails if any page is indexable before launch."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://victor-studios.github.io/open-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-docs.svg"><img src="assets/light/l-docs.svg" height="34" alt="Documentation"></picture></a>
+<a href="https://github.com/victor-studios?tab=repositories&amp;type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-repos.svg"><img src="assets/light/l-repos.svg" height="34" alt="All repositories"></picture></a>
+</p>
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"><img src="assets/light/s03.svg" width="100%" alt="What I can do for you"></picture>
 
 <p align="center">
 <a href="https://www.fiverr.com/victorstudios/build-a-responsive-framer-website-with-scroll-animations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sv-framer.svg"><img src="assets/light/sv-framer.svg" width="32%" alt="Framer websites: Responsive sites with real scroll motion, CMS and SEO, from Figma or from scratch."></picture></a>
@@ -45,7 +59,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"><img src="assets/light/s03.svg" width="100%" alt="Selected client work"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"><img src="assets/light/s04.svg" width="100%" alt="Selected client work"></picture>
 
 <p align="center">
 <a href="https://www.behance.net/gallery/232965655/Medelz-Music-Streaming-Artist-Discovery-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/w-medelz.svg"><img src="assets/light/w-medelz.svg" width="32%" alt="Medelz, music platform"></picture></a>
@@ -61,12 +75,12 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"><img src="assets/light/s04.svg" width="100%" alt="Tools I ship with"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"><img src="assets/light/s05.svg" width="100%" alt="Tools I ship with"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" width="100%" alt="Figma, Framer, React, Next.js, TypeScript, Tailwind, Flutter, Node.js, Python, Supabase, Firebase, OpenAI, Claude, n8n, Solidity, Ethereum, Solana, WordPress, Shopify"></picture>
 <br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"><img src="assets/light/s05.svg" width="100%" alt="Building in public"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s06.svg"><img src="assets/light/s06.svg" width="100%" alt="Building in public"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victor-studios/victor-studios/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/victor-studios/victor-studios/output/snake-light.svg" width="100%" alt="Contribution graph being eaten by an orange snake"></picture>
 <br><br>
