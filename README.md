@@ -1,5 +1,7 @@
 <a href="https://www.victorstudios.org/en"><img src="assets/hero.svg" width="100%" alt="Victor Studios: I design and build Framer websites, AI agents, full AI web and mobile apps, and Web3 platforms. 7+ years, 200+ projects."></a>
 
+<p align="center">Victor Studios was founded and is led by <a href="https://vstd.si/salman-ali"><b>Salman Ali (Victor)</b></a>, Founder &amp; CEO.</p>
+
 <p align="center">
 <a href="https://www.victorstudios.org/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-site.svg"><img src="assets/light/l-site.svg" height="34" alt="Website"></picture></a>
 <a href="https://www.framer.com/@vstd/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-framer.svg"><img src="assets/light/l-framer.svg" height="34" alt="Framer"></picture></a>
