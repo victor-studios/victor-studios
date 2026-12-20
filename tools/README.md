@@ -1,6 +1,6 @@
 # Profile graphics
 
-`build.py` draws every SVG in `assets/` in the victorstudios.org palette (ink #0b0c10, orange #ff6a00, cream #f7f0dc, indigo #2a1b72) with Geist, Geist Mono and Oxanium embedded, so GitHub renders them exactly.
+`build.py` draws every SVG in `assets/` in the vstd.si palette (graphite #111416, burnt orange #f4691f, ice clay #e9ece8, teal #3d5a5c) with Geist, Geist Mono and Oxanium embedded, so GitHub renders them exactly.
 
 ```bash
 pip install fonttools pillow

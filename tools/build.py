@@ -23,21 +23,21 @@ OUT = os.path.join(ROOT, "assets")
 DOCS = "/Users/salmanali/Documents"
 CP = f"{DOCS}/contra-portfolio"
 
-# victorstudios.org palette
-ORANGE = "#ff6a00"
-INK = "#0b0c10"
-CREAM = "#f7f0dc"
-INDIGO = "#2a1b72"
-INDIGO_DEEP = "#1e1670"
-PINK = "#f472b6"
-VIOLET = "#a855f7"
+# vstd.si palette: graphite, ice clay, burnt orange, teal smoke
+ORANGE = "#f4691f"
+INK = "#111416"
+CREAM = "#e9ece8"
+INDIGO = "#3d5a5c"
+INDIGO_DEEP = "#2a4042"
+PINK = "#ff8a4a"
+VIOLET = "#ffb27f"
 CYAN = "#22d3ee"
 
 THEMES = {
-    "dark": dict(bg="#0e0f14", card="#13141b", card2="#181a23", line="rgba(255,255,255,0.09)",
-                 text="#f7f0dc", muted="#9aa0ad", chip="#1d1f2a", chiptext="#d9dbe2", tile="#1b1d27"),
-    "light": dict(bg="#fbf8f1", card="#ffffff", card2="#f6f1e4", line="rgba(11,12,16,0.10)",
-                  text="#0b0c10", muted="#5d6270", chip="#f2ecdd", chiptext="#2a2d36", tile="#f4efe3"),
+    "dark": dict(bg="#111416", card="#1b2023", card2="#232a2d", line="rgba(233,236,232,0.10)",
+                 text="#e9ece8", muted="#a7aeac", chip="#232a2d", chiptext="#d5dad6", tile="#232a2d"),
+    "light": dict(bg="#eef0ec", card="#f6f7f4", card2="#e6e9e4", line="rgba(20,24,26,0.12)",
+                  text="#14181a", muted="#566063", chip="#e6e9e4", chiptext="#2a3033", tile="#e6e9e4"),
 }
 
 # ---------------------------------------------------------------- fonts
@@ -202,10 +202,10 @@ def hero():
     s = Svg(W, H)
     s.defs.append(f'''
 <clipPath id="frame"><rect width="{W}" height="{H}" rx="28"/></clipPath>
-<radialGradient id="gIndigo" cx="0.22" cy="0.05" r="0.75"><stop offset="0" stop-color="#3b22b8" stop-opacity="0.95"/>
+<radialGradient id="gIndigo" cx="0.22" cy="0.05" r="0.75"><stop offset="0" stop-color="#4f7578" stop-opacity="0.95"/>
  <stop offset="0.45" stop-color="{INDIGO_DEEP}" stop-opacity="0.55"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient>
 <radialGradient id="gOrange" cx="0.62" cy="1.05" r="0.55"><stop offset="0" stop-color="{ORANGE}" stop-opacity="0.75"/>
- <stop offset="0.5" stop-color="#b8430a" stop-opacity="0.25"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient>
+ <stop offset="0.5" stop-color="#b3440a" stop-opacity="0.25"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient>
 <radialGradient id="gHalo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{ORANGE}" stop-opacity="0.55"/>
  <stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/></radialGradient>
 <linearGradient id="gName" x1="0" x2="1"><stop offset="0" stop-color="{ORANGE}"/><stop offset="0.55" stop-color="{PINK}"/><stop offset="1" stop-color="{VIOLET}"/></linearGradient>
@@ -242,7 +242,7 @@ def hero():
     luri, _ = img_uri(f"{CP}/assets/victor-logo-square.png", 96, 96, fmt="PNG")
     s.add(f'<rect x="48" y="40" width="48" height="48" rx="14" fill="#ffffff"/><image href="{luri}" x="50" y="42" width="44" height="44"/>')
     s.text(112, 61, "VICTOR STUDIOS", "M5", 15, CREAM, spacing=3)
-    s.text(112, 82, "victorstudios.org", "M5", 13, "#b9b3c9")
+    s.text(112, 82, "vstd.si", "M5", 13, "#a7aeac")
     s.add(f'<g><rect x="936" y="44" width="296" height="40" rx="20" fill="#000" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.15"/>'
           f'<circle cx="960" cy="64" r="5" fill="#25d366"/><circle class="pulse" cx="960" cy="64" r="5" fill="#25d366"/></g>')
     s.text(976, 69, "Available for new projects", "G5", 15, CREAM)
@@ -256,7 +256,7 @@ def hero():
     s.add('</g>')
     # typewriter line
     prefix = "I design & build "
-    s.text(56, 322, prefix, "G5", 32, "#d6d2e4")
+    s.text(56, 322, prefix, "G5", 32, "#d5dad6")
     px = 56 + text_width(prefix, "geist", 500, 32)
     phrases = ["Framer websites", "AI agents & automations", "full AI web & mobile apps", "Web3 & NFT platforms"]
     period, slot = 16, 4
@@ -285,7 +285,7 @@ def hero():
     # intro
     for j, ln in enumerate(["7+ years designing and shipping websites, AI products",
                             "and Web3 platforms for startups and brands worldwide."]):
-        s.text(56, 374 + j * 30, ln, "G4", 20, "#b9b3c9")
+        s.text(56, 374 + j * 30, ln, "G4", 20, "#a7aeac")
     # stats
     stats = [("7+", "YEARS"), ("200+", "PROJECTS"), ("150+", "HAPPY CLIENTS"), ("40+", "TEAMS")]
     for k, (n, lab) in enumerate(stats):
@@ -293,7 +293,7 @@ def hero():
         s.add(f'<g class="up" style="animation-delay:{.5 + k * .12:.2f}s">')
         s.add(f'<rect x="{x}" y="446" width="152" height="80" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>')
         s.text(x + 18, 488, n, "X7", 34, CREAM)
-        s.text(x + 18, 512, lab, "M5", 11, "#b9b3c9", spacing=1.5)
+        s.text(x + 18, 512, lab, "M5", 11, "#a7aeac", spacing=1.5)
         s.add('</g>')
     s.add('</g>')
     s.add(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>')
@@ -467,7 +467,7 @@ def cta():
     W, H = 1280, 300
     s = Svg(W, H)
     s.defs.append(f'''<clipPath id="cc"><rect width="{W}" height="{H}" rx="28"/></clipPath>
-<radialGradient id="ca" cx="0.15" cy="0" r="0.8"><stop offset="0" stop-color="#3b22b8" stop-opacity="0.9"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient>
+<radialGradient id="ca" cx="0.15" cy="0" r="0.8"><stop offset="0" stop-color="#4f7578" stop-opacity="0.9"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient>
 <radialGradient id="cb" cx="0.85" cy="1.1" r="0.7"><stop offset="0" stop-color="{ORANGE}" stop-opacity="0.8"/><stop offset="1" stop-color="{INK}" stop-opacity="0"/></radialGradient>
 <pattern id="cg" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity="0.045"/></pattern>
 <linearGradient id="cn" x1="0" x2="1"><stop offset="0" stop-color="{ORANGE}"/><stop offset="0.55" stop-color="{PINK}"/><stop offset="1" stop-color="{VIOLET}"/></linearGradient>''')
@@ -477,12 +477,12 @@ def cta():
     s.text(64, 92, "HAVE A PROJECT IN MIND?", "M5", 16, ORANGE, spacing=3)
     s.text(60, 168, "Let's build it", "G8", 72, CREAM, spacing=-2)
     s.text(60 + text_width("Let's build it ", "geist", 800, 72, -2), 168, "together.", "G8", 72, "url(#cn)", spacing=-2)
-    s.text(64, 222, "Websites, AI agents, full apps and Web3 products, from first sketch to launch.", "G4", 20, "#c9c3d8")
+    s.text(64, 222, "Websites, AI agents, full apps and Web3 products, from first sketch to launch.", "G4", 20, "#c3c9c6")
     bx, by = 960, 196
     s.add(f'<g class="sh"><rect x="{bx}" y="{by}" width="256" height="60" rx="30" fill="{ORANGE}"/>')
     s.text(bx + 34, by + 38, "Get a quote", "G6", 21, "#ffffff")
     s.add(f'<path d="M{bx + 206} {by + 24} l12 0 m0 0 l0 12 m0 -12 l-14 14" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>')
-    s.text(1216, 92, "victorstudios.org", "M5", 15, "#c9c3d8", anchor="end")
+    s.text(1216, 92, "vstd.si", "M5", 15, "#c3c9c6", anchor="end")
     s.add(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="28" fill="none" stroke="#fff" stroke-opacity="0.1"/>')
     return s
 
