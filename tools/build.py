@@ -554,7 +554,7 @@ def main():
                                         ("04", "SELECTED WORK", "Selected client work", "Full case studies on Behance"),
                                         ("05", "STACK", "Tools I ship with", "Design, code, AI and Web3"),
                                         ("06", "ACTIVITY", "Building in public", "Updated daily by GitHub Actions")]:
-            sizes[f"{name}/s{key}"] = save(section(t, key, label, title, note), name, f"s{key}.svg")
+            sizes[f"{name}/s{key}"] = save(section(t, {"02": "06", "03": "02", "04": "03", "05": "04", "06": "05"}.get(key, key), label, title, note), name, f"s{key}.svg")  # shown order: open source is last
         for slug, nm, img, tag, chips, url, acc in PRODUCTS:
             sizes[f"{name}/p-{slug}"] = save(product_card(t, nm, img, tag, chips, url, acc), name, f"p-{slug}.svg")
         tallest = max(len(oss_lines(desc)) for _, desc, *_ in OSS)

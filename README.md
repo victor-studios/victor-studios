@@ -25,38 +25,6 @@
 </p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"><img src="assets/light/s02.svg" width="100%" alt="Open source"></picture>
-
-Victor Studios builds open-source tools for search indexing, AI crawlers, safe URL fetching and price parsing, and runs them on its own sites.
-
-| Package | What it does | npm | GitHub |
-| --- | --- | --- | --- |
-| **next-indexing-kit** | One switch for whether a Next.js App Router site may be indexed: robots, sitemaps, llms.txt and a pre-launch test. | [`next-indexing-kit`](https://www.npmjs.com/package/next-indexing-kit) | [next-indexing-kit](https://github.com/victor-studios/next-indexing-kit) |
-| **ai-crawlers** | AI crawler user agents with verification data: robots.txt tokens, published IP ranges and reverse DNS, each cited. | [`@victor-studios/ai-crawlers`](https://www.npmjs.com/package/@victor-studios/ai-crawlers) | [ai-crawlers](https://github.com/victor-studios/ai-crawlers) |
-| **indexnow-action** | GitHub Action and CLI that submits your sitemap to IndexNow and fails the build on leaked staging hosts. | not on npm yet | [indexnow-action](https://github.com/victor-studios/indexnow-action) |
-| **safe-redirect-check** | SSRF-safe fetch that refuses private addresses at every redirect hop, plus a redirect-chain auditor. | [`@victor-studios/safe-redirect-check`](https://www.npmjs.com/package/@victor-studios/safe-redirect-check) | [safe-redirect-check](https://github.com/victor-studios/safe-redirect-check) |
-| **safe-fetch-mcp** | MCP fetch server that refuses private, loopback and cloud-metadata addresses at every redirect hop. | not on npm yet | [safe-fetch-mcp](https://github.com/victor-studios/safe-fetch-mcp) |
-| **site-door** | Let AI agents call your existing backend: MCP over HTTP, HMAC-signed users, signed change events. Node, Python, PHP, Ruby. | [`@victor-studios/site-door`](https://www.npmjs.com/package/@victor-studios/site-door) | [site-door](https://github.com/victor-studios/site-door) |
-| **safe-ui-blocks** | A closed, size-limited set of UI blocks a language model may send as JSON and an app may draw safely. | [`@victor-studios/safe-ui-blocks`](https://www.npmjs.com/package/@victor-studios/safe-ui-blocks) | [safe-ui-blocks](https://github.com/victor-studios/safe-ui-blocks) |
-| **parse-price** | Turn "1.234,56 €" or "₹1,23,456" into a number and a currency code, working out the decimal separator from context. | [`@victor-studios/parse-price`](https://www.npmjs.com/package/@victor-studios/parse-price) | [parse-price](https://github.com/victor-studios/parse-price) |
-| **honest-lint** | Lint markdown articles for evidence and substance: real sources, depth, stale prices, near-duplicates. | [`@victor-studios/honest-lint`](https://www.npmjs.com/package/@victor-studios/honest-lint) | [honest-lint](https://github.com/victor-studios/honest-lint) |
-| **affiliate-stand-down** | Detect an earlier affiliate, cashback or coupon referral so a browser extension stands down. | [`@victor-studios/affiliate-stand-down`](https://www.npmjs.com/package/@victor-studios/affiliate-stand-down) | [affiliate-stand-down](https://github.com/victor-studios/affiliate-stand-down) |
-| **launch-directories** | A link-checked list of places to submit a startup, app or AI tool, as CSV and typed JSON. | not on npm yet | [launch-directories](https://github.com/victor-studios/launch-directories) |
-| **coupon-field-finder** | Find the coupon box, Apply button and order total on a checkout page without per-store selectors. Private preview. | private, not on npm | [coupon-field-finder](https://github.com/victor-studios/coupon-field-finder) |
-
-**Upstream contributions**
-
-- [modelcontextprotocol/ruby-sdk#811](https://github.com/modelcontextprotocol/ruby-sdk/pull/811): name json_schemer as the schema validation dependency in AGENTS.md (merged)
-- [frenchbread/private-ip#37](https://github.com/frenchbread/private-ip/pull/37): classify NAT64 addresses in hex-tail form as private (open)
-- [itgalaxy/generate-robotstxt#155](https://github.com/itgalaxy/generate-robotstxt/pull/155): reject line breaks in robots.txt directive values (open)
-- [JustinBeckwith/linkinator#941](https://github.com/JustinBeckwith/linkinator/pull/941): render markdown files requested with a query string (open)
-
-<p align="center">
-<a href="https://victor-studios.github.io/open-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-docs.svg"><img src="assets/light/l-docs.svg" height="34" alt="Documentation"></picture></a>
-<a href="https://github.com/victor-studios?tab=repositories&amp;type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-repos.svg"><img src="assets/light/l-repos.svg" height="34" alt="All repositories"></picture></a>
-</p>
-<br>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"><img src="assets/light/s03.svg" width="100%" alt="What I can do for you"></picture>
 
 <p align="center">
@@ -106,6 +74,38 @@ Victor Studios builds open-source tools for search indexing, AI crawlers, safe U
 <br><br>
 
 <a href="https://vstd.si"><img src="assets/cta.svg" width="100%" alt="Have a project in mind? Let's build it together. Get a quote at vstd.si"></a>
+<br><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"><img src="assets/light/s02.svg" width="100%" alt="Open source"></picture>
+
+Victor Studios builds open-source tools for search indexing, AI crawlers, safe URL fetching and price parsing, and runs them on its own sites.
+
+| Package | What it does | npm | GitHub |
+| --- | --- | --- | --- |
+| **next-indexing-kit** | One switch for whether a Next.js App Router site may be indexed: robots, sitemaps, llms.txt and a pre-launch test. | [`next-indexing-kit`](https://www.npmjs.com/package/next-indexing-kit) | [next-indexing-kit](https://github.com/victor-studios/next-indexing-kit) |
+| **ai-crawlers** | AI crawler user agents with verification data: robots.txt tokens, published IP ranges and reverse DNS, each cited. | [`@victor-studios/ai-crawlers`](https://www.npmjs.com/package/@victor-studios/ai-crawlers) | [ai-crawlers](https://github.com/victor-studios/ai-crawlers) |
+| **indexnow-action** | GitHub Action and CLI that submits your sitemap to IndexNow and fails the build on leaked staging hosts. | not on npm yet | [indexnow-action](https://github.com/victor-studios/indexnow-action) |
+| **safe-redirect-check** | SSRF-safe fetch that refuses private addresses at every redirect hop, plus a redirect-chain auditor. | [`@victor-studios/safe-redirect-check`](https://www.npmjs.com/package/@victor-studios/safe-redirect-check) | [safe-redirect-check](https://github.com/victor-studios/safe-redirect-check) |
+| **safe-fetch-mcp** | MCP fetch server that refuses private, loopback and cloud-metadata addresses at every redirect hop. | not on npm yet | [safe-fetch-mcp](https://github.com/victor-studios/safe-fetch-mcp) |
+| **site-door** | Let AI agents call your existing backend: MCP over HTTP, HMAC-signed users, signed change events. Node, Python, PHP, Ruby. | [`@victor-studios/site-door`](https://www.npmjs.com/package/@victor-studios/site-door) | [site-door](https://github.com/victor-studios/site-door) |
+| **safe-ui-blocks** | A closed, size-limited set of UI blocks a language model may send as JSON and an app may draw safely. | [`@victor-studios/safe-ui-blocks`](https://www.npmjs.com/package/@victor-studios/safe-ui-blocks) | [safe-ui-blocks](https://github.com/victor-studios/safe-ui-blocks) |
+| **parse-price** | Turn "1.234,56 €" or "₹1,23,456" into a number and a currency code, working out the decimal separator from context. | [`@victor-studios/parse-price`](https://www.npmjs.com/package/@victor-studios/parse-price) | [parse-price](https://github.com/victor-studios/parse-price) |
+| **honest-lint** | Lint markdown articles for evidence and substance: real sources, depth, stale prices, near-duplicates. | [`@victor-studios/honest-lint`](https://www.npmjs.com/package/@victor-studios/honest-lint) | [honest-lint](https://github.com/victor-studios/honest-lint) |
+| **affiliate-stand-down** | Detect an earlier affiliate, cashback or coupon referral so a browser extension stands down. | [`@victor-studios/affiliate-stand-down`](https://www.npmjs.com/package/@victor-studios/affiliate-stand-down) | [affiliate-stand-down](https://github.com/victor-studios/affiliate-stand-down) |
+| **launch-directories** | A link-checked list of places to submit a startup, app or AI tool, as CSV and typed JSON. | not on npm yet | [launch-directories](https://github.com/victor-studios/launch-directories) |
+| **coupon-field-finder** | Find the coupon box, Apply button and order total on a checkout page without per-store selectors. Private preview. | private, not on npm | [coupon-field-finder](https://github.com/victor-studios/coupon-field-finder) |
+
+**Upstream contributions**
+
+- [modelcontextprotocol/ruby-sdk#811](https://github.com/modelcontextprotocol/ruby-sdk/pull/811): name json_schemer as the schema validation dependency in AGENTS.md (merged)
+- [frenchbread/private-ip#37](https://github.com/frenchbread/private-ip/pull/37): classify NAT64 addresses in hex-tail form as private (open)
+- [itgalaxy/generate-robotstxt#155](https://github.com/itgalaxy/generate-robotstxt/pull/155): reject line breaks in robots.txt directive values (open)
+- [JustinBeckwith/linkinator#941](https://github.com/JustinBeckwith/linkinator/pull/941): render markdown files requested with a query string (open)
+
+<p align="center">
+<a href="https://victor-studios.github.io/open-source/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-docs.svg"><img src="assets/light/l-docs.svg" height="34" alt="Documentation"></picture></a>
+<a href="https://github.com/victor-studios?tab=repositories&amp;type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/l-repos.svg"><img src="assets/light/l-repos.svg" height="34" alt="All repositories"></picture></a>
+</p>
 
 
 <!-- Graphics are generated by tools/build.py in the Victor Studios palette. -->
