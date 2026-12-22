@@ -23,6 +23,10 @@
 <a href="https://syvo.si"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-syvo.svg"><img src="assets/light/p-syvo.svg" width="32%" alt="SYVO: A personal AI agent. Ask in plain words and it finds, books or sells for you, then waits for your OK."></picture></a>
 <a href="https://lovii.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-lovii.svg"><img src="assets/light/p-lovii.svg" width="32%" alt="LOVII: A private journal for couples. One short note a day, drawn by AI as an illustrated card."></picture></a>
 </p>
+
+<p align="center">
+<a href="https://yepcodes.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-yepcodes.svg"><img src="assets/light/p-yepcodes.svg" width="32%" alt="YEPCODES: Verified promo codes and deals with proof they work, on the web, in Chrome and through AI."></picture></a>
+</p>
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"><img src="assets/light/s03.svg" width="100%" alt="What I can do for you"></picture>

@@ -502,6 +502,9 @@ PRODUCTS = [
     ("lovii", "LOVII", f"{CP}/products/lovii-cover.jpg",
      "A private journal for couples. One short note a day, drawn by AI as an illustrated card.",
      ["iOS", "Android", "AI art"], "Visit lovii.app", PINK),
+    ("yepcodes", "YEPCODES", os.path.join(TOOLS, "covers", "yepcodes-cover.png"),
+     "Verified promo codes and deals with proof they work, on the web, in Chrome and through AI.",
+     ["Web", "Chrome", "AI", "MCP"], "Visit yepcodes.com", "#673DE6"),
 ]
 
 SERVICES = [
