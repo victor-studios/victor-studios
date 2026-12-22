@@ -7,4 +7,4 @@ pip install fonttools pillow
 python3 tools/build.py
 ```
 
-Edit the `PRODUCTS`, `OSS`, `SERVICES`, `WORK` and `PILLS` lists to change the cards. Source images are read from the local Victor Studios folders.
+Edit the `PRODUCTS`, `OSS`, `SERVICES`, `WORK` and `PILLS` lists to change the cards. Source images are read from the local Victor Studios folders. The YepCodes cover lives in `tools/covers/yepcodes-cover.png`.
